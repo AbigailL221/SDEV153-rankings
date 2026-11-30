@@ -23,8 +23,8 @@ tr {
     background-color: black;
     text-align: center;
 }
-@media screen and (max-width: 300px) {
-    img {
+@media screen and (max-width: 500px) {
+    .container {
         text-align:center;
     }
 }
