@@ -28,8 +28,14 @@ tr {
         text-align:center;
     }
 }
-@media screen and (max-width: 700px) {
+@media screen and (max-width: 500px) {
     table, tr, th, td {
         display: block;
+    }
+    tr {
+        position: absolute;
+    }
+    td {
+        position: relative;
     }
 }
