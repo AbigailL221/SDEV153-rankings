@@ -23,11 +23,11 @@ tr {
     background-color: black;
     text-align: center;
 }
-@media (max-width: 500px) {
+@media (max-width: 300px) {
     img {
         text-align:center;
     }
     tr {
-grid-template-columns: 1fr;
+        table-layout: auto;
     }
 }
