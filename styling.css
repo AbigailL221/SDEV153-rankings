@@ -18,6 +18,9 @@ p {
     font-size: 20px;
     line-height: 1.5;
 }
+th {
+    background-color: gray;
+}
 tr {
     color: white;
     background-color: black;
@@ -33,18 +36,10 @@ tr {
         display: block;
     }
     tr th {
-        position: absolute;
-        top: -9999px;
-        left: -9999px;
+        position: relative;
     }
     td {
         position: relative;
-        border: none;
-        padding-left: 50%;
-    }
-    td:before {
-        position: absolute;
-        left: 6px;
-        content: attr(data-label);
+    
     }
 }
