@@ -32,7 +32,7 @@ tr {
     table, tr, th, td {
         display: block;
     }
-    tr {
+    tr th {
         position: absolute;
     }
     td {
