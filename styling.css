@@ -34,8 +34,17 @@ tr {
     }
     tr th {
         position: absolute;
+        top: -9999px;
+        left: -9999px;
     }
     td {
         position: relative;
+        border: none;
+        padding-left: 50%;
+    }
+    td:before {
+        position: absolute;
+        left: 6px;
+        content: attr(data-label);
     }
 }
