@@ -26,11 +26,6 @@ tr {
     background-color: black;
     text-align: center;
 }
-@media screen and (max-width: 500px) {
-    .container {
-        text-align:center;
-    }
-}
 @media screen and (max-width: 1000px) {
     table, tr, th, td {
         display: block;
