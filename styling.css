@@ -28,7 +28,7 @@ tr {
         text-align:center;
     }
 }
-@media screen and (max-width: 500px) {
+@media screen and (max-width: 1000px) {
     table, tr, th, td {
         display: block;
     }
